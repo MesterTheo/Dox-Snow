@@ -435,6 +435,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed1a124b03f2f4749b604ae8c3f9dbe2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  Speed: 5
+  hoppekraft: 1
 --- !u!50 &1800293720
 Rigidbody2D:
   serializedVersion: 5
