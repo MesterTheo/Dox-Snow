@@ -31,10 +31,5 @@ public class Player : MonoBehaviour
         rb.linearVelocity = retning * Speed;
 
     }
-    //jumping//
-
-    
-
-
 }
 
