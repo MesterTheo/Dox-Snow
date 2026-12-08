@@ -29,7 +29,12 @@ public class Player : MonoBehaviour
             retning += new Vector2(1, 0);
         }
         rb.linearVelocity = retning * Speed;
-
+        
+        Vector2 hop = new Vector2(0, 0);
+        if (Input.GetKey(KeyCode.Space))
+        {
+            hop += new Vector2(0, 1);
+        }
     }
 }
 
