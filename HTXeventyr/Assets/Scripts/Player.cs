@@ -28,9 +28,19 @@ public class Player : MonoBehaviour
         {
             retning += new Vector2(1, 0);
         }
-        
-      
-        rb.linearVelocity = retning * Speed;
+        retning*= Speed;
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            retning.y = hoppekraft;
+        }
+        else
+        {
+            retning.y = rb.linearVelocity.y;
+        }
+        rb.linearVelocity = retning;
+
+
+        Debug.DrawRay(transform.position, Vector3.down*1.05f, Color.red);
     }
 }
 
